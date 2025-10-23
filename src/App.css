@@ -1,0 +1,22 @@
+@import "tailwindcss";
+:root {
+  /* === McDonald's x Makima Color Palette === */
+
+  /* Primary Red — Deep Blood Red */
+  --color-primary-red: #8B0000;
+
+  /* Accent Yellow — Golden Mustard */
+  --color-accent-yellow: #FFD700;
+
+  /* Secondary Black — Obsidian Black */
+  --color-secondary-black: #0A0A0A;
+
+  /* Highlight White — Soft Ivory */
+  --color-highlight-white: #F5F5F0;
+
+  /* Shadow Red — Dark Crimson */
+  --color-shadow-red: #4B0000;
+
+  /* Neutral Gray — Smoke Gray */
+  --color-neutral-gray: #B3B3B3;
+}
